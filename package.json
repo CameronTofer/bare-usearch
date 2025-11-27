@@ -1,0 +1,21 @@
+{
+  "name": "bare-usearch",
+  "version": "0.1.0",
+  "description": "USearch vector similarity search bindings for Bare",
+  "main": "index.js",
+  "addon": true,
+  "files": [
+    "index.js",
+    "prebuilds"
+  ],
+  "scripts": {
+    "generate": "bare-make generate",
+    "build": "bare-make build",
+    "install": "bare-make install",
+    "prebuild": "bare-make generate && bare-make build && bare-make install",
+    "clean": "rm -rf build prebuilds"
+  },
+  "devDependencies": {
+    "cmake-bare": "^1.0.0"
+  }
+}

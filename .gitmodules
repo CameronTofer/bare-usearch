@@ -1,0 +1,3 @@
+[submodule "vendor/usearch"]
+	path = vendor/usearch
+	url = https://github.com/unum-cloud/usearch.git
