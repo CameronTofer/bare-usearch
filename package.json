@@ -61,7 +61,7 @@
     "test:bare": "brittle-bare test/*.js",
     "test:node": "brittle test/*.js",
     "clean": "rm -rf build prebuilds",
-    "update-usearch": "git submodule update --remote vendor/usearch"
+    "update-usearch": "git submodule update --remote --recursive vendor/usearch"
   },
   "dependencies": {
     "require-addon": "^1.0.0"
