@@ -1,4 +1,4 @@
-const binding = require.addon('.')
+const binding = require('./binding')
 
 class Index {
   constructor (opts = {}) {

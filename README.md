@@ -16,7 +16,7 @@ Fast approximate nearest neighbor search for high-dimensional vectors.
 Clone with submodules:
 
 ```bash
-git clone --recursive https://github.com/user/bare-usearch
+git clone --recursive https://github.com/CameronTofer/bare-usearch
 cd bare-usearch
 ```
 
@@ -30,15 +30,7 @@ Install dependencies and build:
 
 ```bash
 npm install
-npm run prebuild
-```
-
-Or manually:
-
-```bash
-bare-make generate
-bare-make build
-bare-make install
+npm run build
 ```
 
 ## Usage
@@ -72,10 +64,18 @@ index.free()
 See `examples/` for more:
 - `basic.js` - Basic usage with add/search/remove
 - `persistence.js` - Saving and loading indexes
+- `topics.js` - Topic extraction using vector similarity
 
 Run examples with:
 ```bash
 bare examples/basic.js
+```
+
+## Testing
+
+```bash
+npm test            # bare
+npm run test:node   # node
 ```
 
 ## API Reference
@@ -124,7 +124,9 @@ new Index(options?)
 |----------|--------------|
 | macOS | arm64, x64 |
 | Linux | x64, arm64 |
-| Windows | x64 |
+| Windows | x64, arm64 |
+| Android | arm64, arm, x64, ia32 |
+| iOS | arm64, x64 (simulator) |
 
 ## License
 
